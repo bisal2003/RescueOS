@@ -12,3 +12,7 @@ node_modules/
 frontend/dist/
 *.zip
 .pytest_cache/
+catalyst_build/
+app-config.json
+.catalystrc
+catalyst.json
